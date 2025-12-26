@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 32cca9849b7aaf4479a1feed39155006, type: 3}
+  m_Name: D1Q2_SiapkanSenjata
+  m_EditorClassIdentifier: 
+  questId: D1Q2_SiapkanSenjata
+  title: Siapkan untuk pertahan diri!
+  description: 
+  availableDay: 1
+  objectives:
+  - type: 0
+    targetId: kayu
+    requiredAmount: 2
+    description: Kumpulkan kayu
+  - type: 0
+    targetId: batu
+    requiredAmount: 4
+    description: Kumpulkan batu
+  rewardXP: 0
+  rewardItems:
+  - {fileID: 11400000, guid: ffc599469eeeae2468462cf4753a781b, type: 2}
